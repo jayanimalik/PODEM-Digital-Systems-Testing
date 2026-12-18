@@ -1,0 +1,6 @@
+*.exe
+*.o
+.vscode/
+__pycache__/
+podem_results.txt
+report_plots/

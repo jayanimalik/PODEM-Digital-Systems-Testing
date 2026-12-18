@@ -1,0 +1,4 @@
+INV 1 2
+AND 1 2 3
+INPUT 1 -1
+OUTPUT 3 -1
